@@ -1,0 +1,9 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>EOIR Evidence Packet Forge</title>
+        <!-- Populated by scripts/publish-release.sh (which wraps Sparkle's
+             generate_appcast) once the first signed release (Phase 9) ships.
+             Until then this is an intentionally empty, valid feed. -->
+    </channel>
+</rss>
